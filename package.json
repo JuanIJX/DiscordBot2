@@ -29,6 +29,7 @@
     "@discordjs/opus": "^0.10.0",
     "@discordjs/voice": "^0.18.0",
     "bufferutil": "^4.0.9",
+    "discord-api-types": "0.38.53",
     "discord-player": "^7.1.0",
     "discord-player-youtubei": "^1.4.2",
     "discord.js": "^14.18.0",
